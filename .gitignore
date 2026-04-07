@@ -1,0 +1,21 @@
+# Python Related
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Flutter / Dart Related
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# IDE / OS Related
+.vscode/
+.idea/
+*.DS_Store
